@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "117609293880",
+    "project_id": "beatdrop-4335a",
+    "storage_bucket": "beatdrop-4335a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117609293880:android:f10207419d925ee95fdecd",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-OsGbHVCNogxqGU6BoBkmJ-c0dEkkrvA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
